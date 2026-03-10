@@ -9,7 +9,8 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.tally"
     },
     "android": {
       "adaptiveIcon": {
@@ -40,6 +41,9 @@
         }
       ]
     ],
+    "router": {
+      "root": "src"
+    },
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
